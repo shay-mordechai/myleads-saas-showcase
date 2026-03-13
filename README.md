@@ -1,5 +1,6 @@
-> **🔒 Note:** The source code for MyLeads AI is proprietary and hosted in a private repository to protect Intellectual Property (IP) and maintain strict security standards. This repository serves as an architectural overview and technical showcase of the platform.
-> **🌐 Live SaaS Domain:** [https://my-leads.app](https://my-leads.app)
+> 🔒 **Note:** The source code for MyLeads AI is proprietary and hosted in a private repository to protect Intellectual Property (IP) and maintain strict security standards. This repository serves as an architectural overview and technical showcase of the platform.
+
+🌐 **Live SaaS Domain:** [https://my-leads.app](https://my-leads.app)
 
 # MyLeads AI 🛡️ (formerly LeadFlow)
 
@@ -60,7 +61,7 @@ graph TD
 
 ### 2. Ops & Out-of-Band Management
 
-* **Global Exception Handler (The "Airbag"):** Intercepts 500 Internal Server Errors globally, prevents stack trace leakage to the client by rendering a generic localized message, and instantly dispatches a detailed HTML crash report to the administration team via email.
+* **Global Exception Handler (The "Airbag"):** Intercepts `500 Internal Server Errors` globally, prevents stack trace leakage to the client by rendering a generic localized message, and instantly dispatches a detailed HTML crash report to the administration team via email.
 * **Out-of-Band Administration:** Admin actions (like partner approval) are strictly disabled in the web UI and moved to a secure, unified CLI (`manage_cli.py`) accessed only via SSH, eliminating the risk of Admin-Panel web exploits.
 
 ### 3. Database Integrity & Reliability
@@ -138,8 +139,7 @@ docker-compose up -d --build
 
 ---
 
-## 👤 Author
-
-**Shay Mordechai** *Cloud Security Enthusiast & Full-Stack Developer.* Passionate about bridging the gap between modern software development, AI automation, and enterprise-grade security architecture.
+👤 **Author**
+**Shay Mordechai** – Cloud Security Enthusiast & Full-Stack Developer. Passionate about bridging the gap between modern software development, AI automation, and enterprise-grade security architecture.
 
 *Verified Secure Deployment via GitHub Actions.* 🟢
